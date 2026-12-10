@@ -1,2 +1,45 @@
-# Plant-Green-Inertia-
-A collection of daily tasks and practical exercises completed as part of my Data Analytics learning journey. This repository documents my day-to-day progress, assignments, hands-on practice, and learning activities, organized into folders for each task or day.
+# Plant Green Inertia
+
+A collection of practical data analytics projects completed as a day-by-day learning journey. Each folder contains the workbook, source code, report, dashboard, or supporting dataset for that day's work.
+
+## Projects
+
+### Day 1: Student Performance Dashboard
+
+An academic analytics project that cleans student performance and feedback data, analyzes exam outcomes, stores data in SQLite, and presents interactive charts and student profiles in a Streamlit dashboard. The project includes the source and cleaned CSV files, Python cleaning and analysis scripts, SQL queries, a SQLite database, and a findings report.
+
+The included student and performance data are synthetic. See the [project README](Day%201%20-%20Student%20Performance%20Dashboard/README.md) for setup instructions and details.
+
+### Day 2: Spreadsheet Task
+
+A sales spreadsheet exercise using a **Sales Data** table with product, price, quantity, discount, total, and final price columns. Formulas calculate totals and final prices, while a second sheet lists spreadsheet functions used in the task, including SUM, AVERAGE, and MAX.
+
+### Day 3: Cleaning Data in Spreadsheet
+
+A customer data quality exercise using spreadsheet formulas to identify repeated customer names, validate purchase amounts, and flag city spelling inconsistencies. The workbook contains customer IDs, contact details, purchase amounts, and formula-based checks.
+
+### Day 4: Power BI Dashboard Projects
+
+Three Power BI dashboard projects, each with a supporting Excel dataset:
+
+- **Daily Spending** — spending data and a Power BI report.
+- **Internship Fees** — internship data and a Power BI report.
+- **Real Estate** — real estate data and a Power BI report.
+
+Open the `.pbix` reports in Power BI Desktop. Supporting workbooks are stored next to their corresponding reports.
+
+## Repository Structure
+
+```text
+Day 1 - Student Performance Dashboard/
+Day 2 - Spreadsheet Task/
+Day 3 - Cleaning Data In Spreadsheet/
+Day 4 - Power BI Dashboard Project/
+  Daily Spending Data set/
+  Internships Dataset/
+  Real Estate Data/
+```
+
+## Technologies
+
+Python, Pandas, NumPy, SQLite, Streamlit, Plotly, Excel, and Power BI.

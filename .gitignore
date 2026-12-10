@@ -1,0 +1,10 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

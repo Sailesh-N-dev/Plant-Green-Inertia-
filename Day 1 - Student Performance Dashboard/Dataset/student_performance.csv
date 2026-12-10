@@ -1,0 +1,141 @@
+﻿Student_ID,Student_Name,College_Name,Department,Academic_Year,Subject,Exam_Attendance,Total_Marks,Obtained_Marks,Result
+GNC001,Sailesh N.,"Guru Nanak College, Chennai",Computer Science,2025-2026,Programming in Python,Present,100,84,Pass
+GNC001,Sailesh N.,"Guru Nanak College, Chennai",Computer Science,2025-2026,Database Management,Present,100,40,Pass
+GNC001,Sailesh N.,"Guru Nanak College, Chennai",Computer Science,2025-2026,Data Structures,Present,100,64,Pass
+GNC001,Sailesh N.,"Guru Nanak College, Chennai",Computer Science,2025-2026,Computer Networks,Present,100,32,Fail
+GNC002,Student 02,"Guru Nanak College, Chennai",Commerce,2025-2026,Financial Accounting,Absent,100,,Absent
+GNC002,Student 02,"Guru Nanak College, Chennai",Commerce,2025-2026,Business Economics,Present,100,40,Pass
+GNC002,Student 02,"Guru Nanak College, Chennai",Commerce,2025-2026,Corporate Accounting,Present,100,51,Pass
+GNC002,Student 02,"Guru Nanak College, Chennai",Commerce,2025-2026,Marketing Management,Absent,100,,Absent
+GNC003,Student 03,"Guru Nanak College, Chennai",Mathematics,2025-2026,Calculus,Present,100,38,Fail
+GNC003,Student 03,"Guru Nanak College, Chennai",Mathematics,2025-2026,Linear Algebra,Present,100,52,Pass
+GNC003,Student 03,"Guru Nanak College, Chennai",Mathematics,2025-2026,Statistics,Present,100,82,Pass
+GNC003,Student 03,"Guru Nanak College, Chennai",Mathematics,2025-2026,Differential Equations,Present,100,84,Pass
+GNC004,Student 04,"Guru Nanak College, Chennai",English,2025-2026,British Literature,Present,100,38,Fail
+GNC004,Student 04,"Guru Nanak College, Chennai",English,2025-2026,Indian Writing in English,Present,100,57,Pass
+GNC004,Student 04,"Guru Nanak College, Chennai",English,2025-2026,Literary Criticism,Present,100,54,Pass
+GNC004,Student 04,"Guru Nanak College, Chennai",English,2025-2026,Communication Skills,Present,100,34,Fail
+GNC005,Student 05,"Guru Nanak College, Chennai",Physics,2025-2026,Mechanics,Present,100,35,Fail
+GNC005,Student 05,"Guru Nanak College, Chennai",Physics,2025-2026,Electricity and Magnetism,Present,100,34,Fail
+GNC005,Student 05,"Guru Nanak College, Chennai",Physics,2025-2026,Optics,Absent,100,,Absent
+GNC005,Student 05,"Guru Nanak College, Chennai",Physics,2025-2026,Thermal Physics,Present,100,87,Pass
+GNC006,Student 06,"Guru Nanak College, Chennai",Computer Science,2025-2026,Programming in Python,Present,100,70,Pass
+GNC006,Student 06,"Guru Nanak College, Chennai",Computer Science,2025-2026,Database Management,Present,100,72,Pass
+GNC006,Student 06,"Guru Nanak College, Chennai",Computer Science,2025-2026,Data Structures,Present,100,42,Pass
+GNC006,Student 06,"Guru Nanak College, Chennai",Computer Science,2025-2026,Computer Networks,Present,100,87,Pass
+GNC007,Student 07,"Guru Nanak College, Chennai",Commerce,2025-2026,Financial Accounting,Present,100,85,Pass
+GNC007,Student 07,"Guru Nanak College, Chennai",Commerce,2025-2026,Business Economics,Present,100,45,Pass
+GNC007,Student 07,"Guru Nanak College, Chennai",Commerce,2025-2026,Corporate Accounting,Absent,100,,Absent
+GNC007,Student 07,"Guru Nanak College, Chennai",Commerce,2025-2026,Marketing Management,Present,100,41,Pass
+GNC008,Student 08,"Guru Nanak College, Chennai",Mathematics,2025-2026,Calculus,Present,100,29,Fail
+GNC008,Student 08,"Guru Nanak College, Chennai",Mathematics,2025-2026,Linear Algebra,Present,100,96,Pass
+GNC008,Student 08,"Guru Nanak College, Chennai",Mathematics,2025-2026,Statistics,Present,100,53,Pass
+GNC008,Student 08,"Guru Nanak College, Chennai",Mathematics,2025-2026,Differential Equations,Present,100,64,Pass
+GNC009,Student 09,"Guru Nanak College, Chennai",English,2025-2026,British Literature,Present,100,32,Fail
+GNC009,Student 09,"Guru Nanak College, Chennai",English,2025-2026,Indian Writing in English,Present,100,61,Pass
+GNC009,Student 09,"Guru Nanak College, Chennai",English,2025-2026,Literary Criticism,Present,100,72,Pass
+GNC009,Student 09,"Guru Nanak College, Chennai",English,2025-2026,Communication Skills,Present,100,38,Fail
+GNC010,Student 10,"Guru Nanak College, Chennai",Physics,2025-2026,Mechanics,Present,100,70,Pass
+GNC010,Student 10,"Guru Nanak College, Chennai",Physics,2025-2026,Electricity and Magnetism,Present,100,27,Fail
+GNC010,Student 10,"Guru Nanak College, Chennai",Physics,2025-2026,Optics,Present,100,44,Pass
+GNC010,Student 10,"Guru Nanak College, Chennai",Physics,2025-2026,Thermal Physics,Present,100,93,Pass
+GNC011,Student 11,"Guru Nanak College, Chennai",Computer Science,2025-2026,Programming in Python,Present,100,26,Fail
+GNC011,Student 11,"Guru Nanak College, Chennai",Computer Science,2025-2026,Database Management,Present,100,44,Pass
+GNC011,Student 11,"Guru Nanak College, Chennai",Computer Science,2025-2026,Data Structures,Present,100,90,Pass
+GNC011,Student 11,"Guru Nanak College, Chennai",Computer Science,2025-2026,Computer Networks,Present,100,72,Pass
+GNC012,Student 12,"Guru Nanak College, Chennai",Commerce,2025-2026,Financial Accounting,Present,100,43,Pass
+GNC012,Student 12,"Guru Nanak College, Chennai",Commerce,2025-2026,Business Economics,Present,100,93,Pass
+GNC012,Student 12,"Guru Nanak College, Chennai",Commerce,2025-2026,Corporate Accounting,Present,100,64,Pass
+GNC012,Student 12,"Guru Nanak College, Chennai",Commerce,2025-2026,Marketing Management,Present,100,67,Pass
+GNC013,Student 13,"Guru Nanak College, Chennai",Mathematics,2025-2026,Calculus,Absent,100,,Absent
+GNC013,Student 13,"Guru Nanak College, Chennai",Mathematics,2025-2026,Linear Algebra,Present,100,69,Pass
+GNC013,Student 13,"Guru Nanak College, Chennai",Mathematics,2025-2026,Statistics,Present,100,41,Pass
+GNC013,Student 13,"Guru Nanak College, Chennai",Mathematics,2025-2026,Differential Equations,Present,100,79,Pass
+GNC014,Student 14,"Guru Nanak College, Chennai",English,2025-2026,British Literature,Present,100,29,Fail
+GNC014,Student 14,"Guru Nanak College, Chennai",English,2025-2026,Indian Writing in English,Present,100,26,Fail
+GNC014,Student 14,"Guru Nanak College, Chennai",English,2025-2026,Literary Criticism,Present,100,44,Pass
+GNC014,Student 14,"Guru Nanak College, Chennai",English,2025-2026,Communication Skills,Absent,100,,Absent
+GNC015,Student 15,"Guru Nanak College, Chennai",Physics,2025-2026,Mechanics,Present,100,59,Pass
+GNC015,Student 15,"Guru Nanak College, Chennai",Physics,2025-2026,Electricity and Magnetism,Present,100,89,Pass
+GNC015,Student 15,"Guru Nanak College, Chennai",Physics,2025-2026,Optics,Present,100,82,Pass
+GNC015,Student 15,"Guru Nanak College, Chennai",Physics,2025-2026,Thermal Physics,Present,100,85,Pass
+GNC016,Student 16,"Guru Nanak College, Chennai",Computer Science,2025-2026,Programming in Python,Present,100,73,Pass
+GNC016,Student 16,"Guru Nanak College, Chennai",Computer Science,2025-2026,Database Management,Present,100,42,Pass
+GNC016,Student 16,"Guru Nanak College, Chennai",Computer Science,2025-2026,Data Structures,Present,100,28,Fail
+GNC016,Student 16,"Guru Nanak College, Chennai",Computer Science,2025-2026,Computer Networks,Present,100,52,Pass
+GNC017,Student 17,"Guru Nanak College, Chennai",Commerce,2025-2026,Financial Accounting,Absent,100,,Absent
+GNC017,Student 17,"Guru Nanak College, Chennai",Commerce,2025-2026,Business Economics,Present,100,48,Pass
+GNC017,Student 17,"Guru Nanak College, Chennai",Commerce,2025-2026,Corporate Accounting,Present,100,25,Fail
+GNC017,Student 17,"Guru Nanak College, Chennai",Commerce,2025-2026,Marketing Management,Present,100,86,Pass
+GNC018,Student 18,"Guru Nanak College, Chennai",Mathematics,2025-2026,Calculus,Present,100,66,Pass
+GNC018,Student 18,"Guru Nanak College, Chennai",Mathematics,2025-2026,Linear Algebra,Present,100,44,Pass
+GNC018,Student 18,"Guru Nanak College, Chennai",Mathematics,2025-2026,Statistics,Present,100,89,Pass
+GNC018,Student 18,"Guru Nanak College, Chennai",Mathematics,2025-2026,Differential Equations,Present,100,27,Fail
+GNC019,Student 19,"Guru Nanak College, Chennai",English,2025-2026,British Literature,Present,100,67,Pass
+GNC019,Student 19,"Guru Nanak College, Chennai",English,2025-2026,Indian Writing in English,Present,100,54,Pass
+GNC019,Student 19,"Guru Nanak College, Chennai",English,2025-2026,Literary Criticism,Present,100,55,Pass
+GNC019,Student 19,"Guru Nanak College, Chennai",English,2025-2026,Communication Skills,Present,100,61,Pass
+GNC020,Student 20,"Guru Nanak College, Chennai",Physics,2025-2026,Mechanics,Present,100,29,Fail
+GNC020,Student 20,"Guru Nanak College, Chennai",Physics,2025-2026,Electricity and Magnetism,Present,100,31,Fail
+GNC020,Student 20,"Guru Nanak College, Chennai",Physics,2025-2026,Optics,Present,100,62,Pass
+GNC020,Student 20,"Guru Nanak College, Chennai",Physics,2025-2026,Thermal Physics,Present,100,31,Fail
+GNC021,Student 21,"Guru Nanak College, Chennai",Computer Science,2025-2026,Programming in Python,Present,100,35,Fail
+GNC021,Student 21,"Guru Nanak College, Chennai",Computer Science,2025-2026,Database Management,Present,100,30,Fail
+GNC021,Student 21,"Guru Nanak College, Chennai",Computer Science,2025-2026,Data Structures,Present,100,95,Pass
+GNC021,Student 21,"Guru Nanak College, Chennai",Computer Science,2025-2026,Computer Networks,Present,100,91,Pass
+GNC022,Student 22,"Guru Nanak College, Chennai",Commerce,2025-2026,Financial Accounting,Present,100,81,Pass
+GNC022,Student 22,"Guru Nanak College, Chennai",Commerce,2025-2026,Business Economics,Present,100,85,Pass
+GNC022,Student 22,"Guru Nanak College, Chennai",Commerce,2025-2026,Corporate Accounting,Present,100,36,Fail
+GNC022,Student 22,"Guru Nanak College, Chennai",Commerce,2025-2026,Marketing Management,Present,100,61,Pass
+GNC023,Student 23,"Guru Nanak College, Chennai",Mathematics,2025-2026,Calculus,Present,100,69,Pass
+GNC023,Student 23,"Guru Nanak College, Chennai",Mathematics,2025-2026,Linear Algebra,Present,100,39,Fail
+GNC023,Student 23,"Guru Nanak College, Chennai",Mathematics,2025-2026,Statistics,Present,100,28,Fail
+GNC023,Student 23,"Guru Nanak College, Chennai",Mathematics,2025-2026,Differential Equations,Present,100,63,Pass
+GNC024,Student 24,"Guru Nanak College, Chennai",English,2025-2026,British Literature,Present,100,34,Fail
+GNC024,Student 24,"Guru Nanak College, Chennai",English,2025-2026,Indian Writing in English,Present,100,72,Pass
+GNC024,Student 24,"Guru Nanak College, Chennai",English,2025-2026,Literary Criticism,Present,100,91,Pass
+GNC024,Student 24,"Guru Nanak College, Chennai",English,2025-2026,Communication Skills,Present,100,23,Fail
+GNC025,Student 25,"Guru Nanak College, Chennai",Physics,2025-2026,Mechanics,Present,100,90,Pass
+GNC025,Student 25,"Guru Nanak College, Chennai",Physics,2025-2026,Electricity and Magnetism,Present,100,37,Fail
+GNC025,Student 25,"Guru Nanak College, Chennai",Physics,2025-2026,Optics,Present,100,63,Pass
+GNC025,Student 25,"Guru Nanak College, Chennai",Physics,2025-2026,Thermal Physics,Present,100,80,Pass
+GNC026,Student 26,"Guru Nanak College, Chennai",Computer Science,2025-2026,Programming in Python,Present,100,77,Pass
+GNC026,Student 26,"Guru Nanak College, Chennai",Computer Science,2025-2026,Database Management,Present,100,91,Pass
+GNC026,Student 26,"Guru Nanak College, Chennai",Computer Science,2025-2026,Data Structures,Present,100,54,Pass
+GNC026,Student 26,"Guru Nanak College, Chennai",Computer Science,2025-2026,Computer Networks,Present,100,76,Pass
+GNC027,Student 27,"Guru Nanak College, Chennai",Commerce,2025-2026,Financial Accounting,Present,100,54,Pass
+GNC027,Student 27,"Guru Nanak College, Chennai",Commerce,2025-2026,Business Economics,Present,100,83,Pass
+GNC027,Student 27,"Guru Nanak College, Chennai",Commerce,2025-2026,Corporate Accounting,Present,100,64,Pass
+GNC027,Student 27,"Guru Nanak College, Chennai",Commerce,2025-2026,Marketing Management,Present,100,66,Pass
+GNC028,Student 28,"Guru Nanak College, Chennai",Mathematics,2025-2026,Calculus,Present,100,27,Fail
+GNC028,Student 28,"Guru Nanak College, Chennai",Mathematics,2025-2026,Linear Algebra,Present,100,34,Fail
+GNC028,Student 28,"Guru Nanak College, Chennai",Mathematics,2025-2026,Statistics,Present,100,27,Fail
+GNC028,Student 28,"Guru Nanak College, Chennai",Mathematics,2025-2026,Differential Equations,Present,100,70,Pass
+GNC029,Student 29,"Guru Nanak College, Chennai",English,2025-2026,British Literature,Present,100,55,Pass
+GNC029,Student 29,"Guru Nanak College, Chennai",English,2025-2026,Indian Writing in English,Present,100,44,Pass
+GNC029,Student 29,"Guru Nanak College, Chennai",English,2025-2026,Literary Criticism,Present,100,22,Fail
+GNC029,Student 29,"Guru Nanak College, Chennai",English,2025-2026,Communication Skills,Present,100,92,Pass
+GNC030,Student 30,"Guru Nanak College, Chennai",Physics,2025-2026,Mechanics,Present,100,39,Fail
+GNC030,Student 30,"Guru Nanak College, Chennai",Physics,2025-2026,Electricity and Magnetism,Present,100,62,Pass
+GNC030,Student 30,"Guru Nanak College, Chennai",Physics,2025-2026,Optics,Present,100,36,Fail
+GNC030,Student 30,"Guru Nanak College, Chennai",Physics,2025-2026,Thermal Physics,Present,100,49,Pass
+GNC031,Student 31,"Guru Nanak College, Chennai",Computer Science,2025-2026,Programming in Python,Absent,100,,Absent
+GNC031,Student 31,"Guru Nanak College, Chennai",Computer Science,2025-2026,Database Management,Absent,100,,Absent
+GNC031,Student 31,"Guru Nanak College, Chennai",Computer Science,2025-2026,Data Structures,Present,100,26,Fail
+GNC031,Student 31,"Guru Nanak College, Chennai",Computer Science,2025-2026,Computer Networks,Present,100,47,Pass
+GNC032,Student 32,"Guru Nanak College, Chennai",Commerce,2025-2026,Financial Accounting,Present,100,27,Fail
+GNC032,Student 32,"Guru Nanak College, Chennai",Commerce,2025-2026,Business Economics,Present,100,80,Pass
+GNC032,Student 32,"Guru Nanak College, Chennai",Commerce,2025-2026,Corporate Accounting,Present,100,88,Pass
+GNC032,Student 32,"Guru Nanak College, Chennai",Commerce,2025-2026,Marketing Management,Absent,100,,Absent
+GNC033,Student 33,"Guru Nanak College, Chennai",Mathematics,2025-2026,Calculus,Present,100,77,Pass
+GNC033,Student 33,"Guru Nanak College, Chennai",Mathematics,2025-2026,Linear Algebra,Present,100,31,Fail
+GNC033,Student 33,"Guru Nanak College, Chennai",Mathematics,2025-2026,Statistics,Present,100,31,Fail
+GNC033,Student 33,"Guru Nanak College, Chennai",Mathematics,2025-2026,Differential Equations,Present,100,69,Pass
+GNC034,Student 34,"Guru Nanak College, Chennai",English,2025-2026,British Literature,Present,100,48,Pass
+GNC034,Student 34,"Guru Nanak College, Chennai",English,2025-2026,Indian Writing in English,Present,100,27,Fail
+GNC034,Student 34,"Guru Nanak College, Chennai",English,2025-2026,Literary Criticism,Present,100,71,Pass
+GNC034,Student 34,"Guru Nanak College, Chennai",English,2025-2026,Communication Skills,Present,100,36,Fail
+GNC035,Student 35,"Guru Nanak College, Chennai",Physics,2025-2026,Mechanics,Present,100,65,Pass
+GNC035,Student 35,"Guru Nanak College, Chennai",Physics,2025-2026,Electricity and Magnetism,Present,100,89,Pass
+GNC035,Student 35,"Guru Nanak College, Chennai",Physics,2025-2026,Optics,Present,100,23,Fail
+GNC035,Student 35,"Guru Nanak College, Chennai",Physics,2025-2026,Thermal Physics,Present,100,81,Pass

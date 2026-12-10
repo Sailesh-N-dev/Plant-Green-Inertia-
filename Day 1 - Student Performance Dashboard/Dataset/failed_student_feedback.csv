@@ -1,0 +1,41 @@
+﻿Student_ID,Student_Name,Failed_Subject,Main_Reason_For_Failure,Daily_Study_Hours,Class_Attendance,Preparation_Level,Difficulty_Level,Improvement_Suggestions
+GNC001,Sailesh N.,Computer Networks,Low class attendance,0.9,High,Good,Moderate,Ask questions in class
+GNC003,Student 03,Calculus,Personal problems,3.3,High,Good,Moderate,Seek faculty help
+GNC004,Student 04,British Literature,Difficulty understanding concepts,1.9,High,Poor,Difficult,Create a weekly study plan
+GNC004,Student 04,Communication Skills,Examination anxiety,1.4,Low,Moderate,Moderate,Improve attendance
+GNC005,Student 05,Mechanics,Lack of preparation,0.8,Low,Moderate,Moderate,Create a weekly study plan
+GNC005,Student 05,Electricity and Magnetism,Lack of preparation,1.0,Low,Good,Difficult,Ask questions in class
+GNC008,Student 08,Calculus,Difficulty understanding concepts,3.0,Moderate,Good,Easy,Practice past papers
+GNC009,Student 09,British Literature,Low class attendance,2.9,Moderate,Good,Easy,Attend revision classes
+GNC009,Student 09,Communication Skills,Low class attendance,2.6,Moderate,Good,Moderate,Create a weekly study plan
+GNC010,Student 10,Electricity and Magnetism,Poor time management,1.6,High,Moderate,Moderate,Practice past papers
+GNC011,Student 11,Programming in Python,Difficulty understanding concepts,2.7,High,Good,Moderate,Ask questions in class
+GNC014,Student 14,British Literature,Low class attendance,0.8,Moderate,Good,Moderate,Attend revision classes
+GNC014,Student 14,Indian Writing in English,Low class attendance,1.6,Low,Moderate,Easy,Practice past papers
+GNC016,Student 16,Data Structures,Lack of preparation,0.6,Moderate,Good,Moderate,Attend revision classes
+GNC017,Student 17,Corporate Accounting,Difficulty understanding concepts,1.2,High,Good,Moderate,Create a weekly study plan
+GNC018,Student 18,Differential Equations,Examination anxiety,0.6,Low,Poor,Easy,Improve attendance
+GNC020,Student 20,Mechanics,Lack of preparation,1.0,High,Poor,Easy,Practice past papers
+GNC020,Student 20,Electricity and Magnetism,Difficulty understanding concepts,3.1,Moderate,Poor,Moderate,Improve attendance
+GNC020,Student 20,Thermal Physics,Lack of preparation,1.5,Moderate,Moderate,Difficult,Create a weekly study plan
+GNC021,Student 21,Programming in Python,Low class attendance,2.1,Moderate,Moderate,Moderate,Seek faculty help
+GNC021,Student 21,Database Management,Lack of preparation,3.2,High,Poor,Difficult,Improve attendance
+GNC022,Student 22,Corporate Accounting,Difficulty understanding concepts,2.8,High,Poor,Moderate,Improve attendance
+GNC023,Student 23,Linear Algebra,Low class attendance,2.6,Moderate,Good,Easy,Create a weekly study plan
+GNC023,Student 23,Statistics,Low class attendance,1.2,High,Good,Easy,Seek faculty help
+GNC024,Student 24,British Literature,Difficulty understanding concepts,3.1,Moderate,Good,Moderate,Seek faculty help
+GNC024,Student 24,Communication Skills,Poor time management,2.7,Moderate,Good,Moderate,Seek faculty help
+GNC025,Student 25,Electricity and Magnetism,Personal problems,1.3,Low,Poor,Moderate,Ask questions in class
+GNC028,Student 28,Calculus,Low class attendance,2.3,Low,Moderate,Moderate,Seek faculty help
+GNC028,Student 28,Linear Algebra,Examination anxiety,3.4,High,Good,Easy,Create a weekly study plan
+GNC028,Student 28,Statistics,Difficulty understanding concepts,2.4,Moderate,Moderate,Difficult,Attend revision classes
+GNC029,Student 29,Literary Criticism,Lack of preparation,2.1,Low,Good,Easy,Attend revision classes
+GNC030,Student 30,Mechanics,Examination anxiety,2.0,High,Moderate,Easy,Create a weekly study plan
+GNC030,Student 30,Optics,Lack of preparation,1.7,Moderate,Poor,Moderate,Create a weekly study plan
+GNC031,Student 31,Data Structures,Lack of preparation,1.6,Moderate,Good,Difficult,Ask questions in class
+GNC032,Student 32,Financial Accounting,Poor time management,2.5,Moderate,Moderate,Difficult,Create a weekly study plan
+GNC033,Student 33,Linear Algebra,Low class attendance,3.0,High,Poor,Difficult,Seek faculty help
+GNC033,Student 33,Statistics,Low class attendance,0.7,Low,Moderate,Moderate,Seek faculty help
+GNC034,Student 34,Indian Writing in English,Difficulty understanding concepts,3.2,High,Moderate,Difficult,Improve attendance
+GNC034,Student 34,Communication Skills,Lack of preparation,1.3,High,Moderate,Easy,Improve attendance
+GNC035,Student 35,Optics,Lack of preparation,1.7,High,Moderate,Moderate,Attend revision classes
