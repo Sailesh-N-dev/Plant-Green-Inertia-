@@ -28,6 +28,12 @@ Three Power BI dashboard projects, each with a supporting Excel dataset:
 
 Open the `.pbix` reports in Power BI Desktop. Supporting workbooks are stored next to their corresponding reports.
 
+### Day 5: E-Commerce Intelligence Project Proposal
+
+A project selection and analysis report proposing an e-commerce intelligence solution for customer churn risk, customer lifetime value (CLV), demand forecasting, customer segmentation, cohort retention, and market-basket analysis. It outlines a planned data pipeline, technical stack, analytical methods, evaluation measures, expected Power BI outputs, and data privacy considerations.
+
+This folder contains the project report in [Word format](Day%205%20-%20Choosing%20The%20Project%20and%20Making%20the%20Report/Advanced%20E-Commerce%20Intelligence%20Project%20Report.docx) and [PDF format](Day%205%20-%20Choosing%20The%20Project%20and%20Making%20the%20Report/Advanced_Ecommerce_Intelligence_Project_Report.pdf). It is a proposal: implementation and model validation are future activities.
+
 ## Repository Structure
 
 ```text
@@ -38,6 +44,9 @@ Day 4 - Power BI Dashboard Project/
   Daily Spending Data set/
   Internships Dataset/
   Real Estate Data/
+Day 5 - Choosing The Project and Making the Report/
+  Advanced E-Commerce Intelligence Project Report.docx
+  Advanced_Ecommerce_Intelligence_Project_Report.pdf
 ```
 
 ## Technologies
