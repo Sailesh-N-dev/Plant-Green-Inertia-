@@ -1,0 +1,31 @@
+30
+60
+50
+20.0
+Arun
+85
+21
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'bool'>
+[85, 90, 75, 60, 95]
+Total Marks: 405
+Highest Marks: 95
+Lowest Marks: 60
+85 Pass
+90 Pass
+45 Fail
+60 Pass
+35 Fail
+95 Pass
+Available: 85
+Available: 90
+Missing Value Found
+Available: 60
+Available: 95
+Duplicate: 101
+Duplicate: 102
+Duplicate: 101
+Duplicate: 102
+[104, 101, 102, 103]
