@@ -34,6 +34,10 @@ A project selection and analysis report proposing an e-commerce intelligence sol
 
 This folder contains the project report in [Word format](Day%205%20-%20Choosing%20The%20Project%20and%20Making%20the%20Report/Advanced%20E-Commerce%20Intelligence%20Project%20Report.docx) and [PDF format](Day%205%20-%20Choosing%20The%20Project%20and%20Making%20the%20Report/Advanced_Ecommerce_Intelligence_Project_Report.pdf). It is a proposal: implementation and model validation are future activities.
 
+### Day 6: Working With Python and Google Colab
+
+A Python data analysis exercise covering arithmetic, variables and data types, lists, summary functions, pass/fail checks, missing values, duplicate IDs, and removing duplicates. It includes the Python source file and its recorded output.
+
 ## Repository Structure
 
 ```text
@@ -47,6 +51,9 @@ Day 4 - Power BI Dashboard Project/
 Day 5 - Choosing The Project and Making the Report/
   Advanced E-Commerce Intelligence Project Report.docx
   Advanced_Ecommerce_Intelligence_Project_Report.pdf
+Day 6 - Working WIth Python and Google Colab/
+  Python For Data Analysis .py
+  Output  of Pytrhon For Data Analysis File .txt
 ```
 
 ## Technologies
