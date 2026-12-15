@@ -38,6 +38,12 @@ This folder contains the project report in [Word format](Day%205%20-%20Choosing%
 
 A Python data analysis exercise covering arithmetic, variables and data types, lists, summary functions, pass/fail checks, missing values, duplicate IDs, and removing duplicates. It includes the Python source file and its recorded output.
 
+### Day 7: NumPy Working and Mini Project
+
+A Jupyter notebook introducing NumPy arrays and calculations, with examples of sums and averages, student performance and exam grading, employee attendance and salary bonuses, monthly sales, product stock, customer purchases, hospital patient summaries, weather temperatures, and real estate prices. The exercises use array filtering, sorting, unique values, conditional selection, and descriptive statistics.
+
+Open [Numpy.ipynb](Day%207%20-%20Numpy%20Working%20and%20Mini%20Project/Numpy.ipynb) in Jupyter Notebook or Google Colab. Install NumPy with `pip install numpy` if it is not already available.
+
 ## Repository Structure
 
 ```text
@@ -54,6 +60,8 @@ Day 5 - Choosing The Project and Making the Report/
 Day 6 - Working WIth Python and Google Colab/
   Python For Data Analysis .py
   Output  of Pytrhon For Data Analysis File .txt
+Day 7 - Numpy Working and Mini Project/
+  Numpy.ipynb
 ```
 
 ## Technologies
